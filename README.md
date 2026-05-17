@@ -1,4 +1,9 @@
-## O que é um Input Action Asset
+# New Input System — Unity
+Repositório de apoio à mini aula sobre o **New Input System** da Unity.
+Contém o projeto base, o projeto final e um guia de referência abaixo.
+
+---
+### O que é um Input Action Asset
  É um ficheiro do tipo `.inputactions`, é nele que definimos praticamente **tudo sobre os controlos do jogo**, para definirmos os controles utilizamos:
  - Action Maps
  - Actions
@@ -6,7 +11,7 @@
 
 ---
 
-## Action Maps
+### Action Maps
 São um **grupo de ações**, organizados por contexto.
 
 ```
@@ -25,7 +30,7 @@ Você pode deixar um ou múltiplos Maps ativos. Quando o jogador está no menu, 
 
 ---
 
-## Actions
+### Actions
 São os comandos individuais que o utilizador pode executar, ficam dentro de um Action Map e possuem 3 tipos:
 
 | Tipo | O que retorna | Exemplo |
@@ -42,7 +47,7 @@ São os comandos individuais que o utilizador pode executar, ficam dentro de um 
 
 ---
 
-## Control Schemes
+### Control Schemes
 São **perfis de dispositivo**. Defines quais periféricos são necessários para cada scheme.
 
 ```
@@ -54,7 +59,7 @@ A mesma Action pode ter bindings diferentes por scheme, a Unity deteta automatic
 
 ---
 
-## Configurando o projeto
+### Configurando o projeto
 **1.ª Etapa — Crie um Input Action Asset com o nome:**
 `ControlesJogo`
 
@@ -91,3 +96,7 @@ O **Player Input** é o intermediário entre o asset e o script — quando uma A
 2. Arrasta o GameObject do jogador para o campo que aparece
 3. No dropdown escolhe `Jogador → OnMover`
 4. Repete para `Interagir → OnInteragir`
+
+---
+
+> **Nota:** Esta é a primeira vez que faço algo assim, qualquer feedback é bem-vindo.
